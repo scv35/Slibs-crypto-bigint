@@ -246,9 +246,9 @@ dependencies = [
 
 [[package]]
 name = "der"
-version = "0.8.0-rc.6"
+version = "0.8.0-rc.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a7d571780ddd86c50ecbcf7099a945804a55e39c5d13f27d0225c1acecbae248"
+checksum = "7050e8041c28720851f7db83183195b6acf375bb7bb28e3b86f0fe6cbd69459d"
 
 [[package]]
 name = "either"
